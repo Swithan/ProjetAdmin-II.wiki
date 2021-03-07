@@ -1,6 +1,6 @@
 # Schémas
-* [Schéma physique](https://github.com/Swithan/ProjetAdmin-II/wiki/Sch%C3%A9mas#sch%C3%A9ma-woodytoys)
-* [Schéma logique](https://github.com/Swithan/ProjetAdmin-II/wiki/Sch%C3%A9mas#sch%C3%A9ma-prototype)
+* [Schéma Woodytoys](https://github.com/Swithan/ProjetAdmin-II/wiki/Sch%C3%A9mas#sch%C3%A9ma-woodytoys)
+* [Schéma prototype](https://github.com/Swithan/ProjetAdmin-II/wiki/Sch%C3%A9mas#sch%C3%A9ma-prototype)
 
 
 # DNS Externe
