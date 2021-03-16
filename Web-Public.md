@@ -1,4 +1,4 @@
-****## Besoins techniques
+## Besoins techniques
 - Mise en place d'un ERP :  
 Accessible uniquement de manière interne.
 Développement en PHP/MySQL  
