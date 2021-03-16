@@ -1,4 +1,4 @@
-## Besoins techniques
+****## Besoins techniques
 - Mise en place d'un ERP :  
 Accessible uniquement de manière interne.
 Développement en PHP/MySQL  
@@ -10,7 +10,6 @@ Développement en HTML/CSS
 - Mise en place d'un portai web b2b :  
 Il servira pour les revendeurs uniquement.  
 Développement en PHP/MySQL  
-  
 ## Solutions possibles 
 
 ## Solutions choisie 
