@@ -2,11 +2,6 @@
 * [Schéma Woodytoys](https://github.com/Swithan/ProjetAdmin-II/wiki/Sch%C3%A9mas#sch%C3%A9ma-woodytoys)
 * [Schéma prototype](https://github.com/Swithan/ProjetAdmin-II/wiki/Sch%C3%A9mas#sch%C3%A9ma-prototype)
 
-# Web
-* [Analyse](https://github.com/Swithan/ProjetAdmin-II/wiki/Web-plubic#analyse)
-* [Configurations](https://github.com/Swithan/ProjetAdmin-II/wiki/Web-public#configurations)
-* [Documentation](https://github.com/Swithan/ProjetAdmin-II/wiki/Web-public#documentation)
-* [Sécurisation](https://github.com/Swithan/ProjetAdmin-II/wiki/Web-public#sécurisation)
 
 # DNS Externe
 * [Analyse](https://github.com/Swithan/ProjetAdmin-II/wiki/DNS-Interne#analyse)
