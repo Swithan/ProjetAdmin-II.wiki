@@ -1,4 +1,32 @@
 # Analyse
+## Besoins techniques:
+
+•Chaque employé doit avoir son adresse e-mail personnel avec pour format: nom.prenom@woodytoys.be .
+En plus de ces addresses, une adresse "contact@woodytoys.be" doit rediriger avec le secrétariat et une autre adresse "b2b@woodytoys.be" doit rediriger vers les commerciaux.
+
+•Le courrier e-mail doit être accessible via un client mail classique.
+
+•Les e-mails doivent être accessibles depuis l'entreprise, le domicile ou en déplacement.
+
+
+## Solutions:
+Postfix: A beaucoup de documentation et une grande communauté. C'est sécurisé, rapide et facile à configurer.
+
+Exim: N'est disponible que sur Unix-like.
+
+OpenSMTPD: 
+
+qmail: Est peu connu.
+
+Sendmail: Est rapide, facile à configurer et rapide mais moins sécurisé.
+
+
+## Choix:
+Notre choix s'est tourné vers Postfix car c'est libre, rapide, le plus sécurisé et surtout le plus connu.
+
+
+
+### Sources: https://www.alsacreations.com/tuto/lire/614-Serveur-mail-Postfix.html       https://fr.wikipedia.org/wiki/Serveur_de_messagerie_%C3%A9lectronique   https://blog.mailtrap.io/postfix-sendmail-exim/
 # Configurations
 # Documentation
 # Sécurisation
