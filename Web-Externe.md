@@ -1,4 +1,4 @@
-# Analyse
+1. # Analyse
 ## Besoins techniques 
 - Le client a besoin de la mise en place d'un portail web ayant l'url (www.woodytoys.be). Ce site web permettra aux utilisateurs de pouvoir visualiser la gamme de produits de l'entreprise. Concernant le développement celui s'effectuera en HTML/CSS.  
   
@@ -13,8 +13,11 @@ Ce logiciel repose sur une architecture évènementielle asynchrone. C'est égal
    
 - Apache Tomcat  
 Ce logiciel est plutôt tourné pour des applications avec du java. Il peut également fonctionner comme serveur web en passant par coyote.
-  
+   
 - Node.js  
+
+Concernant node.js, c'est environnement Javascript qui peut être utilisé en tant que serveur web. Il utilise une architecture évènementiels capable de gérer des entrées et sorties de manière asynchrone. Il fait partie de la partie web directement et pas là partie logiciel tel que Apache ou Nginx.  
+  
 - Lighttpd   
 ## Solutions choisie
 ## Etapes de configuration
