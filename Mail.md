@@ -14,7 +14,7 @@ Postfix: A beaucoup de documentation et une grande communauté. C'est sécurisé
 
 Exim: N'est disponible que sur Unix-like.
 
-OpenSMTPD: 
+OpenSMTPD: Est assez récent mais moins connu que d'autres.
 
 qmail: Est peu connu.
 
