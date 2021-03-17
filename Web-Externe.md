@@ -1,4 +1,4 @@
-1. # Analyse
+# Analyse
 ## Besoins techniques 
 - Le client a besoin de la mise en place d'un portail web ayant l'url (www.woodytoys.be). Ce site web permettra aux utilisateurs de pouvoir visualiser la gamme de produits de l'entreprise. Concernant le développement celui s'effectuera en HTML/CSS.  
   
