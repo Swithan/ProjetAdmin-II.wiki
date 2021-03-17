@@ -24,6 +24,8 @@ Nous hésitions entre Apache HTTP Server et Nginx pour la partie web du projet. 
 ## Etapes de configuration
 Nginx se lance automatiquement via la commande :  
 sudo service nginx start 
+  
+
 # Configurations
 # Documentation
 # Sécurisation
