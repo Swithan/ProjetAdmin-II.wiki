@@ -22,8 +22,7 @@ Sendmail: Est rapide, facile à configurer et rapide mais moins sécurisé.
 
 
 ## Choix:
-Notre choix s'est tourné vers Postfix pour ça facilité de configuration, sa rapidité, sa sécurité et surtout car c'est le plus connu.
-Postfix est depuis longtemps le plus utilisé dans son domaine.
+Notre choix s'est tourné vers Postfix pour sa rapidité, sa sécurité et sa documentation.
 
 
 
