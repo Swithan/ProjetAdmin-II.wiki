@@ -20,7 +20,7 @@ Concernant node.js, c'est environnement Javascript qui peut être utilisé en ta
 - Lighttpd   
 Pour lighttpd son avantage est sa faible utilisation de la mémoire, cpu tout en étant très rapide. Il repose sur une architecture évènementielle également.
 ## Solutions choisie
-Nous hésitions entre Apache HTTP Server et Nginx pour la partie web du projet. La grande différence est que Apache se base sur les processus pour la gestion des connexions tant dis que Nginx a une approche évènementielle. Nous avons décidé de sélectionner Nginx pour plusieurs raisons. Il est plus performant que Apache dû à sa structure légère et sa rapidité. Selon plusieurs avis il est plus simple d'utilisation concernant la partie configuration.
+Nous hésitions entre Apache HTTP Server et Nginx pour la partie web du projet. La grande différence est que Apache se base sur les processus pour la gestion des connexions tant dis que Nginx a une approche évènementielle. Nous avons décidé de sélectionner Nginx pour plusieurs raisons. Il est plus performant que Apache dû à sa structure légère et sa rapidité. Selon plusieurs, avis il est plus simple d'utilisation concernant la partie configuration.
 ## Etapes de configuration
 # Configurations
 # Documentation
