@@ -40,6 +40,9 @@ Sources :
 - https://www.zdnet.fr/guide-achat/quels-sont-les-serveurs-web-open-source-39840852.htm
 - https://kinsta.com/fr/blog/nginx-vs-apache/
 - https://www.ionos.fr/digitalguide/serveur/know-how/nginx-vs-apache/
+- https://webdock.io/en/docs/how-guides/shared-hosting-multiple-websites/how-configure-nginx-to-serve-multiple-websites-single-vps
+
+
   
 
   
