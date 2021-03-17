@@ -6,10 +6,14 @@
 
 ## Solutions proposées
 - Apache HTTP Server  
+C'est le plus populaire concernant les serveurs web. C'est le logiciel le plus documenté et il possède http/2. Il fonctionne avec une architecture modulaire et évolutive.  
   
 - Nginx 
-  
+Ce logiciel repose sur une architecture évènementielle asynchrone. C'est également un des plus populaires concernant le service web.  
+   
 - Apache Tomcat  
+Ce logiciel est plutôt tourné pour des applications avec du java. Il peut également fonctionner comme serveur web en passant par coyote.
+  
 - Node.js  
 - Lighttpd   
 ## Solutions choisie
