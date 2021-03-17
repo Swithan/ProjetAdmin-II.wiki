@@ -27,9 +27,19 @@ Nginx se lance automatiquement via la commande :
   
 Nginx fonctionne avec des signaux il y a 4 possibilités :  
 - sudo nginx -s stop : Ceci va interrompre Nginx.  
-- sudo nginx -s quit : Interuption après que toutes les requêtes actives ont obtenu une réponse.  
+- sudo nginx -s quit : Interruption après que toutes les requêtes actives ont obtenu une réponse.  
 - sudo nginx -s reload : Le fichier de configuration est à nouveau chargé sans que le serveur soit interrompu.  
 - sudo nginx -s reopen : Les log-files sont relancés.  
+  
+Pour afficher la liste des processus exécutés :  
+- sudo ps -ax | grep nginx  
+Sources : 
+- https://www.ionos.fr/digitalguide/serveur/configuration/tutoriel-nginx-premiers-pas-avec-nginxconf/
+- https://www.zdnet.fr/guide-achat/quels-sont-les-serveurs-web-open-source-39840852.htm
+- https://kinsta.com/fr/blog/nginx-vs-apache/
+- https://www.ionos.fr/digitalguide/serveur/know-how/nginx-vs-apache/
+  
+
   
 # Configurations
 # Documentation
