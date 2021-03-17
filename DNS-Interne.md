@@ -1,7 +1,7 @@
 # Analyse
 ## Besoins techniques:
 
-•Il faut un sous domaine pour implémenter 2 sites et 1 outil web. Le premier site est le site grand public(www.woodytoys.be), le deuxième est pour les revendeurs b2b (b2b.woodytoys.be) enfin, l'outil web est pour les utilisateurs des services internes (réseau interne).
+•Il faut un sous domaine pour implémenter 2 sites et 1 outil web. Le premier site est le site grand public (www.woodytoys.be), le deuxième est pour les revendeurs b2b (b2b.woodytoys.be) enfin, l'outil web est pour les utilisateurs des services internes (réseau interne).
 
 •Il doit pouvoir obtenir des infos sur le gestionnaire du Name Server du domaine Parent pour récupérer les requêtes.
 
