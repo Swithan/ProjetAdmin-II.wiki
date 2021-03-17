@@ -34,6 +34,7 @@ Nginx fonctionne avec des signaux il y a 4 possibilités :
 Pour afficher la liste des processus exécutés :  
 - sudo ps -ax | grep nginx  
 Sources : 
+  
 - https://www.ionos.fr/digitalguide/serveur/configuration/tutoriel-nginx-premiers-pas-avec-nginxconf/
 - https://www.zdnet.fr/guide-achat/quels-sont-les-serveurs-web-open-source-39840852.htm
 - https://kinsta.com/fr/blog/nginx-vs-apache/
