@@ -26,7 +26,7 @@ Nginx se lance automatiquement via la commande :
 - sudo service nginx start 
 
 Nginx fonctionne avec des signaux il y a 4 possibilités :
-- sudo nginx -s stop : Ceci va interrompre Nginx.  
+- sudo nginx -s stop : Ceci va interrompre Nginx.
 - sudo nginx -s quit : Interuption après que toutes les requêtes actives ont obtenu une réponse.
 - sudo nginx -s reload : Le fichier de configuration est à nouveau chargé sans que le serveur soit interrompu.
 - sudo nginx -s reopen : Les log-files sont relancés.
