@@ -10,7 +10,7 @@ En plus de ces addresses, une adresse "contact@woodytoys.be" doit rediriger avec
 
 
 ## Solutions:
-Postfix: A beaucoup de documentation et une grande communauté. C'est sécurisé, rapide et facile à configurer.
+Postfix: A beaucoup de documentation et une grande communauté. C'est sécurisé et rapide.
 
 Exim: N'est disponible que sur Unix-like.
 
@@ -23,6 +23,7 @@ Sendmail: Est rapide, facile à configurer et rapide mais moins sécurisé.
 
 ## Choix:
 Notre choix s'est tourné vers Postfix pour ça facilité de configuration, sa rapidité, sa sécurité et surtout car c'est le plus connu.
+Postfix est depuis longtemps le plus utilisé dans son domaine.
 
 
 
