@@ -24,6 +24,7 @@ Nous hésitions entre Apache HTTP Server et Nginx pour la partie web du projet. 
 ## Etapes de configuration
 Nginx se lance automatiquement via la commande :  
 - sudo service nginx start  
+  
 Nginx fonctionne avec des signaux il y a 4 possibilités :  
 - sudo nginx -s stop : Ceci va interrompre Nginx.  
 - sudo nginx -s quit : Interuption après que toutes les requêtes actives ont obtenu une réponse.  
