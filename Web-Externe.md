@@ -15,10 +15,12 @@ Ce logiciel repose sur une architecture évènementielle asynchrone. C'est égal
 Ce logiciel est plutôt tourné pour des applications avec du java. Il peut également fonctionner comme serveur web en passant par coyote.
    
 - Node.js  
-Concernant node.js, c'est environnement Javascript qui peut être utilisé en tant que serveur web. Il utilise une architecture évènementiels capable de gérer des entrées et sorties de manière asynchrone. Il fait partie de la partie web directement et pas là partie logiciel tel que Apache ou Nginx.  
+Concernant node.js, c'est environnement Javascript qui peut être utilisé en tant que serveur web. Il utilise une architecture évènementiels capable de gérer des entrées et sorties de manière asynchrone. Il fait partie de la partie web directement et pas de là partie logiciel tel que Apache ou Nginx.  
   
 - Lighttpd   
+Pour lighttpd son avantage est sa faible utilisation de la mémoire, cpu tout en étant très rapide. Il repose sur une architecture évènementielle également.
 ## Solutions choisie
+
 ## Etapes de configuration
 # Configurations
 # Documentation
