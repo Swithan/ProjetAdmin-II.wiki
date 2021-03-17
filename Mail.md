@@ -22,7 +22,7 @@ Sendmail: Est rapide, facile à configurer et rapide mais moins sécurisé.
 
 
 ## Choix:
-Notre choix s'est tourné vers Postfix car c'est libre, rapide, le plus sécurisé et surtout le plus connu.
+Notre choix s'est tourné vers Postfix pour ça facilité de configuration, sa rapidité, sa sécurité et surtout car c'est le plus connu.
 
 
 
