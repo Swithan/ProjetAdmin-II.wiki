@@ -23,7 +23,13 @@ Pour lighttpd son avantage est sa faible utilisation de la mémoire, cpu tout en
 Nous hésitions entre Apache HTTP Server et Nginx pour la partie web du projet. La grande différence est que Apache se base sur les processus pour la gestion des connexions tant dis que Nginx a une approche évènementielle. Nous avons décidé de sélectionner Nginx pour plusieurs raisons. Il est plus performant que Apache dû à sa structure légère et sa rapidité. Selon plusieurs, avis il est plus simple d'utilisation concernant la partie configuration.
 ## Etapes de configuration
 Nginx se lance automatiquement via la commande :  
-sudo service nginx start 
+- sudo service nginx start 
+
+Nginx fonctionne avec des signaux il y a 4 possibilités :  
+- sudo nginx -s stop : Ceci va interrompre Nginx.
+- sudo nginx -s quit : Interuption après que toutes les requêtes actives ont obtenu une réponse. 
+- sudo nginx -s reload : Le fichier de configuration est à nouveau chargé sans que le serveur soit interrompu.
+- sudo nginx -s reopen : Les log-files sont relancés.  
   
 
 # Configurations
