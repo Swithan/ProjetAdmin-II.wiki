@@ -7,6 +7,8 @@
 - FreePBX : 
 - C3X : 
 ## Solution choisie
+## Sources
+- https://www.vipvoip.co.uk/voip-traffic-and-network-ports/
 ## Etapes de configuration
 # Configurations
 # Documentation
