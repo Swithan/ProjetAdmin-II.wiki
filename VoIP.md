@@ -7,7 +7,7 @@
 - FreePBX : 
 - C3X : 
 - FreeSWITCH : 
-- Elastix :
+- Elastix : Basé sur Asterisk accompagné d'une interface web.
 ## Solution choisie
 ## Sources
 - https://www.vipvoip.co.uk/voip-traffic-and-network-ports/
