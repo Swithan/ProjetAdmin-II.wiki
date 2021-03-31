@@ -27,7 +27,7 @@ Différents logiciel DNS peuvent répondre aux besoins du client. Les principaux
 Notre choix s'est porté sur Bind9 la dernière version de Bind car il convient aux besoins de ce projet.
 Bind permet de configurer les serveurs en tant que DNS authoritaire et récursive.
 Il est le plus populaire des logiciel DNS et donc avec la plus importante communauté et le plus de documentation.
-Il est aussi facile à implémenter et est compatible avec toutes les plateformes.
+Il est aussi est compatible avec toutes les plateformes.
 
 
 
