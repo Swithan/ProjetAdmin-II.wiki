@@ -6,6 +6,8 @@
 - Asterisk : C'est un framework open source leader dans le marché.
 - FreePBX : 
 - C3X : 
+- FreeSWITCH : 
+- Elastix :
 ## Solution choisie
 ## Sources
 - https://www.vipvoip.co.uk/voip-traffic-and-network-ports/
