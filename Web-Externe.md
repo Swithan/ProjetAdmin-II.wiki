@@ -41,6 +41,7 @@ Pour afficher la liste des processus exécutés :
 - https://kinsta.com/fr/blog/nginx-vs-apache/
 - https://www.ionos.fr/digitalguide/serveur/know-how/nginx-vs-apache/
 - https://webdock.io/en/docs/how-guides/shared-hosting-multiple-websites/how-configure-nginx-to-serve-multiple-websites-single-vps
+- https://www.ionos.fr/digitalguide/serveur/know-how/nginx-vs-apache/#:~:text=On%20dit%20que%20NGINX%20offre,fichier%20de%20configuration%20principal%20HTTPd.&text=Les%20fichiers%20.
 
 
   
