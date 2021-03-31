@@ -4,10 +4,10 @@
 
 
 # DNS Externe
-* [Analyse](https://github.com/Swithan/ProjetAdmin-II/wiki/DNS-Interne#analyse)
-* [Configurations](https://github.com/Swithan/ProjetAdmin-II/wiki/DNS-Interne#configurations)
-* [Documentation](https://github.com/Swithan/ProjetAdmin-II/wiki/DNS-Interne#documentation)
-* [Sécurisation](https://github.com/Swithan/ProjetAdmin-II/wiki/DNS-Interne#sécurisation)
+* [Analyse](https://github.com/Swithan/ProjetAdmin-II/wiki/DNS-Externe#analyse)
+* [Configurations](https://github.com/Swithan/ProjetAdmin-II/wiki/DNS-Externe#configurations)
+* [Documentation](https://github.com/Swithan/ProjetAdmin-II/wiki/DNS-Externe#documentation)
+* [Sécurisation](https://github.com/Swithan/ProjetAdmin-II/wiki/DNS-Externe#sécurisation)
 
 
 # Web Externe
