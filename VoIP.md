@@ -14,6 +14,7 @@
 - https://www.capterra.com/business-phone-systems-software/compare/158704-60249/3CX-vs-Asterisk
 - https://www.sangoma.com/blog/asterisk-freepbx-difference/#:~:text=Asterisk%20is%2C%20in%20fact%2C%20a,ready%2Dto%2Dgo%20PBX.&text=FreePBX%2C%20as%20per%20the%20definition,PBX%20from%20that%20Asterisk%20core.
 - https://getvoip.com/blog/2020/09/23/3cx-vs-freepbx/
+- https://choisirpro.com/standard-telephonique/elastix
 ## Etapes de configuration
 # Configurations
 # Documentation
