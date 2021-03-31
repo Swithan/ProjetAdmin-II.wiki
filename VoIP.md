@@ -7,7 +7,7 @@
 - FreePBX : 
 - C3X : 
 ## Solution choisie
-# Etapes de configuration
+## Etapes de configuration
 # Configurations
 # Documentation
 # Sécurisation
