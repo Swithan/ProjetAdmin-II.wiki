@@ -10,6 +10,7 @@
 ## Solution choisie
 Notre choix s'est porté vers Asterisk et C3X car ils ont tous les deux de beaux profils en tant que PBX. Ils ont tous une version gratuit et payante donc de ce point de vue là, c'est égalité. Les deux logiciels sont capables de supporter tous les types d'entreprises, c'est au niveau des fonctionnalités que C3X s'est démarqué. Simplement par la fonctionnalité email dont nous avons besoin dans le cadre de notre projet.
 ## Sources
+- https://www.3cx.fr/voip-sip/voix-sur-ip/
 - https://telecomreseller.com/2020/09/09/all-about-freeswitch-and-how-it-compares-with-asterisk/
 - https://techprojournal.com/3cx-vs-asterisk/
 - https://www.voip-info.org/3cx/
