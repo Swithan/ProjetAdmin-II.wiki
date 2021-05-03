@@ -8,9 +8,10 @@
 - FreeSWITCH : Similaire a Asterisk.
 - Elastix : Basé sur Asterisk accompagné d'une interface web.
 ## Solution choisie
-Notre choix s'est porté vers Asterisk et C3X car ils ont tous les deux de beaux profils en tant que PBX. 
+Notre choix s'est porté vers Asterisk et C3X car ils ont tous les deux de beaux profils en tant que PBX. Ils ont tous une version gratuit et payante donc de ce point de vue là, c'est égalité.
 ## Sources
 - https://telecomreseller.com/2020/09/09/all-about-freeswitch-and-how-it-compares-with-asterisk/
+- https://techprojournal.com/3cx-vs-asterisk/
 ## Etapes de configuration
 # Configurations
 # Documentation
