@@ -22,6 +22,7 @@ Notre choix s'est porté vers Asterisk et C3X car ils ont tous les deux de beaux
 
 ## Etapes de configuration
 - https://www.3cx.fr/docs/manuel/configurer-votre-pbx/
+- https://www.youtube.com/watch?v=PWJ6vDfKku8
 # Configurations
 # Documentation
 # Sécurisation
