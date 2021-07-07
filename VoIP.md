@@ -6,6 +6,7 @@ Il faut concevoir un plan d'adressage en téléphonie IP avec comme besoins :
 - La secrétaire doit disposer d'un softphone pour appeler n'importe qui via un PC
 - Les ouvriers ont un poste téléphonique IP dans l'atelier et le hangar pour les communication interne avec les autres départements
 - Le service comptable est séparé en 2 bureaux, c'est un numéro unique ainsi qu'un numéro spécifique par bureau. Ils peuvent joindre l'extérieur ainsi que tout le service interne sauf le directeur
+- Les commerciaux sont réunis dans un seul bureau, ils peuvent joindre l'extérieur et tout le monde en interne sauf le directeur. Ils disposent de smartphone pour les déplacements
 ## Solutions proposées
 - Asterisk : C'est un framework open source leader dans le marché.
 - 3CX : Grand concurrent d'Asterisk.
