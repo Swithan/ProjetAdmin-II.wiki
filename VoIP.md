@@ -8,6 +8,7 @@ Il faut concevoir un plan d'adressage en téléphonie IP avec comme besoins :
 - Le service comptable est séparé en 2 bureaux, c'est un numéro unique ainsi qu'un numéro spécifique par bureau. Ils peuvent joindre l'extérieur ainsi que tout le service interne sauf le directeur
 - Les commerciaux sont réunis dans un seul bureau, ils peuvent joindre l'extérieur et tout le monde en interne sauf le directeur. Ils disposent de smartphone pour les déplacements
 - La direction dispose d'un numéro qui est capable de joindre l'extérieur ainsi que tout le service interne. Dans le sens inverse les appels sont redirigés vers la secrétaire d'abord
+Les employés ont besoin d'une boîte vocal.
 ## Solutions proposées
 - Asterisk : C'est un framework open source leader dans le marché.
 - 3CX : Grand concurrent d'Asterisk.
