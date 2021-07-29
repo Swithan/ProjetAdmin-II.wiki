@@ -15,7 +15,7 @@ Les employés ont besoin d'une boîte vocal.
 - FreeSWITCH : Similaire a Asterisk.
 - Elastix : Basé sur Asterisk accompagné d'une interface web.
 ## Solution choisie
-Notre choix s'est porté vers Asterisk et C3X car ils ont tous les deux de beaux profils en tant que PBX. Ils ont tous une version gratuit et payante donc de ce point de vue là, c'est égalité. Les deux logiciels sont capables de supporter tous les types d'entreprises, c'est au niveau des fonctionnalités que C3X s'est démarqué. Simplement par la fonctionnalité email dont nous avons besoin dans le cadre de notre projet.
+Notre choix s'est porté vers Asterisk et C3X car ils ont tous les deux de beaux profils en tant que PBX. Ils ont tous une version gratuit et payante donc de ce point de vue là, c'est égalité. Les deux logiciels sont capables de supporter tous les types d'entreprises, Asterisk est open-source. Il a été présenté au cours ce qui donne un grand avantage. Il possède en grosse communauté ce qui donne beaucoup de tutoriels et une présence en cas de problèmes.
 ## Sources
 - https://www.3cx.fr/voip-sip/voix-sur-ip/
 - https://telecomreseller.com/2020/09/09/all-about-freeswitch-and-how-it-compares-with-asterisk/
