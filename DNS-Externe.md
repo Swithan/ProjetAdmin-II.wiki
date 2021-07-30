@@ -50,6 +50,7 @@ Les fichiers de configurations sont disponibles ici : [DNS externe](https://gith
 ## Maintenance
 ## Troubleshooting
 ## Erreurs fréquentes
+- La seule erreur lors de la configuration était d'exposer le port 53 en UDP et TCP => La commande était : -p 53:53/udp -p 53:53/tcp
 ## Sources
 - https://doc.ubuntu-fr.org/bind9
-# Sécurisation
+# Sécurisation 
