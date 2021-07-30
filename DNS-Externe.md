@@ -48,5 +48,6 @@ Les fichiers de configurations sont disponibles ici : [DNS externe](https://gith
 ## Installation
 ## Maintenance
 ## Monitoring
-##Troubleshooting
+## Troubleshooting
+## Erreurs fréquentes
 # Sécurisation
