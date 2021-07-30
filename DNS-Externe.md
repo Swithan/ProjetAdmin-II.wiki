@@ -45,6 +45,7 @@ Les fichiers de configurations sont disponibles ici : [DNS externe](https://gith
 * [Configuration des zones](https://github.com/Swithan/ProjetAdmin-II/blob/main/DNS_externe/named.conf.local) : Contient les liens vers les fichiers de zone
 * [Options](https://github.com/Swithan/ProjetAdmin-II/blob/main/DNS_externe/named.conf.options) : Contient les configurations des options
 ## Installation
+- docker pull
 ## Maintenance
 ## Troubleshooting
 ## Erreurs fréquentes
