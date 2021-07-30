@@ -45,8 +45,8 @@ Les fichiers de configurations sont disponibles ici : [DNS externe](https://gith
 * [Configuration des zones](https://github.com/Swithan/ProjetAdmin-II/blob/main/DNS_externe/named.conf.local) : Contient les liens vers les fichiers de zone
 * [Options](https://github.com/Swithan/ProjetAdmin-II/blob/main/DNS_externe/named.conf.options) : Contient les configurations des options
 ## Installation
-- docker pull
-- docker run -dit -p 53:53/udp -p 53:53/tcp --name=soa -h ns
+- docker pull swithan/projet-admin:dns_externe
+- docker run -dit -p 53:53/udp -p 53:53/tcp --name=soa -h ns swithan/projet-admin:dns_externe
 ## Maintenance
 ## Troubleshooting
 ## Erreurs fréquentes
