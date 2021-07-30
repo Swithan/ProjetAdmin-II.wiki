@@ -44,4 +44,7 @@ Les fichiers de configurations sont disponibles ici : [DNS externe](https://gith
 * [Options](https://github.com/Swithan/ProjetAdmin-II/blob/main/DNS_externe/named.conf.options) : Contient les configurations des options
 
 # Documentation
+
+## Installation
+## Troubleshooting
 # Sécurisation
