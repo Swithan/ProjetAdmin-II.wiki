@@ -46,6 +46,7 @@ Les fichiers de configurations sont disponibles ici : [DNS externe](https://gith
 * [Options](https://github.com/Swithan/ProjetAdmin-II/blob/main/DNS_externe/named.conf.options) : Contient les configurations des options
 ## Installation
 - docker pull
+- docker run -dit -p 53:53/udp -p 53:53/tcp --name=soa -h ns
 ## Maintenance
 ## Troubleshooting
 ## Erreurs fréquentes
