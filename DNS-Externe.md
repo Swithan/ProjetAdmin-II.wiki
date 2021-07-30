@@ -34,6 +34,14 @@ Il est aussi est compatible avec toutes les plateformes.
 ### Sources:
 https://blog.hostdns.com/top-dns-server-software/
 https://tinydns.org/compare-different-dns-servers/
+
 # Configurations
+Les fichiers de configurations sont disponibles ici : [DNS externe](https://github.com/Swithan/ProjetAdmin-II/tree/main/DNS_externe)
+
+* [Fichier de zone](https://github.com/Swithan/ProjetAdmin-II/blob/main/DNS_externe/zones/db.m1-6) : Contient tout les records du domaine
+* [Hosts](https://github.com/Swithan/ProjetAdmin-II/blob/main/DNS_externe/hosts) : Contient les configurations d'adresses IP (dont l'IP du container Docker)
+* [Configuration des zones](https://github.com/Swithan/ProjetAdmin-II/blob/main/DNS_externe/named.conf.local) : Contient les liens vers les fichiers de zone
+* [Options](https://github.com/Swithan/ProjetAdmin-II/blob/main/DNS_externe/named.conf.options) : Contient les configurations des options
+
 # Documentation
 # Sécurisation
