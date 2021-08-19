@@ -46,8 +46,7 @@ Les fichiers de configurations sont disponibles ici : [DNS externe](https://gith
 * [Configuration des zones](https://github.com/Swithan/ProjetAdmin-II/blob/main/DNS_externe/named.conf.local) : Contient les liens vers les fichiers de zone
 * [Options](https://github.com/Swithan/ProjetAdmin-II/blob/main/DNS_externe/named.conf.options) : Contient les configurations des options
 ## Installation
-- docker pull swithan/projet-admin:dns_externe
-- docker run -dit -p 53:53/udp -p 53:53/tcp --name=soa -h ns swithan/projet-admin:dns_externe
+- docker run -dit -p 53:53/udp -p 53:53/tcp --name=soa -h ns dns_externe
 ## Maintenance
 La maintenance du DNS consiste à tenir à jour les différentes configurations en cas de changement dans la structure du réseau de l'entreprise.<br/>
 Cela se fait via la modification des fichiers de configuration.
