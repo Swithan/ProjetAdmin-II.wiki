@@ -40,6 +40,7 @@ Les fichiers de configurations sont disponibles ici : [DNS externe](https://gith
 
 # Documentation
 ## Organisation
+
 * [Fichier de zone](https://github.com/Swithan/ProjetAdmin-II/blob/main/DNS_externe/zones/db.m1-6) : Contient tout les records du domaine
 * [Hosts](https://github.com/Swithan/ProjetAdmin-II/blob/main/DNS_externe/hosts) : Contient les configurations d'adresses IP (dont l'IP du container Docker)
 * [Configuration des zones](https://github.com/Swithan/ProjetAdmin-II/blob/main/DNS_externe/named.conf.local) : Contient les liens vers les fichiers de zone
@@ -48,9 +49,19 @@ Les fichiers de configurations sont disponibles ici : [DNS externe](https://gith
 - docker pull swithan/projet-admin:dns_externe
 - docker run -dit -p 53:53/udp -p 53:53/tcp --name=soa -h ns swithan/projet-admin:dns_externe
 ## Maintenance
+La maintenance du DNS consiste à tenir à jour les différentes configurations en cas de changement dans la structure du réseau de l'entreprise.<br/>
+Cela se fait via la modification des fichiers de configuration.
+Il est aussi nécessaire que le serveur et ses outils soit à jour.<br/>
+Pour cela, il faut utiliser les commandes suivantes:
+
+`apt-get update`
+`pt-get upgrade`
+`apt-get update bind9`
 ## Troubleshooting
+Les principaux outils de troubleshooting DNS sont:
+- dig: Dig demande des informations au serveur telles que l'adresse ip d'un serveur dont on connait le nom. Cela permet de voir si le DNS fonctionne correctement. 
+- Wireshark/Tcpdump: Ces deux outils similaires permettent de voir le flux de paquets entrant et sortant, y compris les paquets DNS.
+- Les fichiers de log: Des erreurs peuvent apparaître dans le fichier /var/log/messages. Le consulter en cas de problème peut aider à débugger le DNS.
 ## Erreurs fréquentes
 - La seule erreur lors de la configuration était d'exposer le port 53 en UDP et TCP => La commande était : -p 53:53/udp -p 53:53/tcp
-## Sources
-- https://doc.ubuntu-fr.org/bind9
 # Sécurisation 
