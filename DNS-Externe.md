@@ -55,7 +55,7 @@ Il est aussi nécessaire que le serveur et ses outils soit à jour.<br/>
 Pour cela, il faut utiliser les commandes suivantes:
 
 `apt-get update`
-`pt-get upgrade`
+`apt-get upgrade`
 `apt-get update bind9`
 ## Troubleshooting
 Les principaux outils de troubleshooting DNS sont:
